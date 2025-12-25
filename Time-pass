@@ -1,0 +1,18 @@
+            return;
+        }
+
+        resultDiv.innerText = "Thinking...";
+        
+        setTimeout(() => {
+            // The Paradox Logic: 10% chance of a "Chaos" answer
+            const chaosChance = Math.random();
+            if (chaosChance > 0.9) {
+                resultDiv.style.color = "#cf6679";
+                resultDiv.innerText = "✨ CHAOS: Do none of them. Take a nap instead.";
+            } else {
+                const randomIndex = Math.floor(Math.random() * options.length);
+                resultDiv.style.color = "#03dac6";
+                resultDiv.innerText = `GO WITH: ${options[randomIndex].toUpperCase()}`;
+            }
+        }, 800);
+    }
